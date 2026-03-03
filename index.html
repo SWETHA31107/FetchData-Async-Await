@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async and Await</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <div class="max-w-[100%] bg-slate-300">
+
+        <div class="w-[90%] md:w-[75%] mx-auto flex justify-center items-center min-h-screen ">
+            <div class="flex flex-col justify-center items-center p-5 gap-7 rounded-lg bg-slate-500 w-full md:w-[50%] lg:w-[40%]">
+                <h1 class="text-white text-lg md:text-xl font-bold">Bacon Ipsum Data</h1>
+                <div class="flex gap-3">
+                     <button class="px-5 py-3  bg-green-800 text-white rounded-lg font-semibold " id="btn">Get Data</button>
+                    <button class="px-5  py-3 bg-green-800 text-white rounded-lg font-semibold " id="refresh">Refresh</button>
+                </div>
+                <h2 class="hidden" id="load">Loading...</h2>
+                <h2 id="error" class="text-red-600"></h2>
+                <div id="output"></div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
